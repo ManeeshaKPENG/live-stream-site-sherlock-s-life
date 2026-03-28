@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0f0f0f;
+  color: white;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+}
+
+/* VIDEO */
+.video-section {
+  flex: 3;
+  position: relative;
+  padding: 10px;
+}
+
+video {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* LIVE BADGE */
+.live-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: red;
+  padding: 5px 10px;
+  font-weight: bold;
+  border-radius: 5px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0.5; }
+}
+
+.video-info {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* CHAT */
+.chat-section {
+  flex: 1;
+  background: #181818;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+#chat-box {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.message {
+  margin: 5px 0;
+}
+
+.chat-input {
+  display: flex;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+}
+
+.chat-input button {
+  padding: 8px;
+  background: red;
+  color: white;
+  border: none;
+}

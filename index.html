@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Live Streaming</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Video Section -->
+  <div class="video-section">
+    <div class="live-badge">🔴 LIVE</div>
+
+    <!-- ✅ UPDATED VIDEO CODE -->
+    <video id="liveVideo" autoplay muted loop playsinline controls>
+      <source src="assets/video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <div class="video-info">
+      <span id="viewers">1,024 watching</span>
+      <span id="timer">Streaming Now</span>
+    </div>
+  </div>
+
+  <!-- Chat Section -->
+  <div class="chat-section">
+    <h3>Live Chat</h3>
+    <div id="chat-box"></div>
+
+    <div class="chat-input">
+      <input type="text" placeholder="Type a message...">
+      <button>Send</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
